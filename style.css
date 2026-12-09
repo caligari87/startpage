@@ -7,7 +7,8 @@ body {
 	font-family:	sans-serif;
 	font-size:0px;
 	color: #222222;
-	background-image: url("chrome://global/skin/media/imagedoc-darknoise.png");
+	background-color: darkslategrey;
+	/*background-image: url("chrome://global/skin/media/imagedoc-darknoise.png");*/
 }
 
 div.centerbox {
@@ -19,11 +20,12 @@ div.centerbox {
 	text-align:center;
 	vertical-align:top;
 	//box-shadow:0px 1px 1px black;
-	background: hsl(0,0%,100%) url("chrome://global/skin/media/imagedoc-lightnoise.png");
+	/*background: hsl(0,0%,100%) url("chrome://global/skin/media/imagedoc-lightnoise.png");*/
 	padding:32px;
 	max-width: 336px;
 	//height:75%;
 	transition: box-shadow 0.75s,top 0.75s;
+	background-color: ghostwhite;
 }
 
 div.centerbox:hover	{ 
